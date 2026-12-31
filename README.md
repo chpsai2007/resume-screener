@@ -40,14 +40,4 @@ The easiest way to run the entire stack (Frontend, Backend, and PostgreSQL) is u
 1. **Scanner:** Paste Job Description, upload PDFs, and click "Analyze". Results are automatically saved.
 2. **Dashboard:** Switch to the "Dashboard" tab to see history. Search by keywords or filenames, and click any record to reload its full analysis and interview questions.
 
----
-*Jakka Yeswanth Teja ©️ 2026., AI212 IIT Ropar Project*
 
-## Credits and changes
-Based on [ML_Resume_Screnner](https://github.com/YeswanthTejaJakka/ML_Resume_Screnner) by Jakka Yeswanth Teja.
-
-Changes in this copy:
-- Dashboard history now shows the same score as the original scan.
-- A non-numeric ATS score from Gemini no longer crashes the request.
-- Frontend image uses Node 22, because Vite 7 does not support Node 18.
-- Gemini model updated to gemini-3.5-flash.
